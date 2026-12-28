@@ -24,7 +24,7 @@ jobs:
           sh ./prepare.sh
       - name: Build ytproxy-go
         run: |
-          docker run --init --rm -t -v ${{ github.workspace }}:/io -w /io go:trixie sh build.sh
+          docker run --init --rm -t -v ${{ github.workspace }}:/io -w /io golang:trixie sh build.sh
       - name: Upload build artifacts
         uses: actions/upload-artifact@v7
         with:
